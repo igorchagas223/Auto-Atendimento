@@ -1,29 +1,39 @@
 💳 Auto-Atendimento de Caixa
 
-Um pequeno sistema em Python que simula o autoatendimento de um caixa de supermercado.
-O programa permite registrar produtos, calcular o total da compra e escolher diferentes formas de pagamento com descontos ou juros.
+Um sistema em Python que simula o autoatendimento de um caixa de supermercado.
+O programa registra produtos, calcula o total da compra e permite escolher entre várias formas de pagamento, incluindo débito, crédito à vista, parcelado e dinheiro, aplicando automaticamente descontos ou juros.
 
 🧠 Sobre o Projeto
 
-Esse projeto foi criado com o objetivo de praticar estruturas condicionais, laços de repetição, operações matemáticas e formatos de saída no terminal usando Python.
+Este projeto foi desenvolvido para treinar:
 
-Durante a execução, o usuário:
+Estruturas condicionais
 
-Informa quantos produtos deseja registrar (máximo de 20).
+Laços de repetição
 
-Digita o preço de cada produto.
+Cálculos de desconto e juros
 
-Escolhe a forma de pagamento desejada:
+Saída de texto formatada
 
-💵 À vista em dinheiro ou cheque → 10% de desconto
+Uso de cores no terminal com ANSI
 
-💳 À vista no cartão → 5% de desconto
+O usuário pode:
 
-💳 2x no cartão → preço normal
+✔ Registrar até 20 produtos
+✔ Digitar o preço de cada item
+✔ Escolher a forma de pagamento entre opções reais usadas em autoatendimentos:
 
-💳 3x ou mais no cartão → 20% de juros
+💳 Débito (à vista)
 
-O programa calcula automaticamente o valor final com base na opção escolhida e mostra um resumo detalhado do pagamento.
+💳 Crédito à vista — 5% de desconto
+
+💳 Crédito 2x sem juros
+
+💳 Crédito 3x ou mais — 20% de juros
+
+💵 Dinheiro / Cheque — 10% de desconto
+
+O sistema então mostra um resumo completo da compra e do pagamento.
 
 ⚙️ Funcionalidades
 
@@ -31,13 +41,15 @@ Registro de até 20 produtos por compra
 
 Cálculo automático do total e subtotais
 
-Opções de desconto ou parcelamento com juros
+Opções reais de pagamento usadas em supermercados
 
-Mensagens coloridas no terminal (usando códigos ANSI)
+Descontos e juros aplicados automaticamente
 
-Exibição organizada dos valores e resultados
+Terminal colorido usando códigos ANSI
 
-🖥️ Exemplo de uso
+Mensagens claras e organizadas durante o processo
+
+🖥️ Exemplo de Uso
 ========================================
            AUTO - ATENDIMENTO           
 ========================================
@@ -54,39 +66,44 @@ TOTAL DA COMPRA: R$ 35.00
 
 Escolha a forma de pagamento
 
-[ 1 ] À vista dinheiro/cheque (10% de desconto)
-[ 2 ] À vista no cartão (5% de desconto)
-[ 3 ] Em até 2x no cartão (preço normal)
-[ 4 ] 3x ou mais no cartão (20% de juros)
-Sua opção: 1
+=== CARTÃO ===
+[ 1 ] Cartão de Débito (à vista)
+[ 2 ] Cartão de Crédito - À Vista (5% de desconto)
+[ 3 ] Cartão de Crédito - 2x sem juros
+[ 4 ] Cartão de Crédito - 3x ou mais (20% de juros)
 
---- RESUMO DO PAGAMENTO ---
-Valor total da compra:     R$ 35.00
-Desconto de 10% aplicado: -R$ 3.50
-------------------------------
-TOTAL A PAGAR:             R$ 31.50
-------------------------------
+=== OUTROS PAGAMENTOS ===
+[ 5 ] Dinheiro / Cheque (10% de desconto)
 
-Pagamento confirmado! Obrigado por comprar conosco. 😊
+Sua opção: 2
 
-🧩 Tecnologias utilizadas
+--- CRÉDITO À VISTA ---
+Valor total: R$ 35.00
+Desconto 5%: -R$ 1.75
+TOTAL A PAGAR: R$ 33.25
+
+Pagamento aprovado no crédito à vista! 💳😊
+
+🧩 Tecnologias Utilizadas
 
 Python 3.x
 
-Módulos padrão (print, input, format, etc.)
+Funções padrão (input, print, format)
 
-Sequências de escape ANSI (para colorir textos no terminal)
+Códigos ANSI para colorir o terminal
 
-🚀 Como executar
+Laços e condicionais
 
-Certifique-se de ter o Python 3 instalado em seu computador.
+🚀 Como Executar
 
-Baixe o arquivo do projeto (auto_atendimento.py) ou clone este repositório:
+Certifique-se de ter Python 3 instalado.
+
+Baixe o projeto ou clone o repositório:
 
 git clone https://github.com/seuusuario/auto-atendimento.git
 
 
-No terminal, entre na pasta do projeto:
+Acesse a pasta:
 
 cd auto-atendimento
 
@@ -97,32 +114,22 @@ python auto_atendimento.py
 
 ⚠️ Observações
 
-O programa limita o número de produtos a 20 para evitar erros de entrada.
+Só é permitido registrar até 20 produtos por compra.
 
-Caso o usuário insira uma opção de pagamento inválida, o sistema mostra um alerta.
+Se o usuário escolher uma opção inválida, o sistema exibe um aviso.
 
-Funciona melhor em terminais que suportam cores ANSI (como o terminal do Linux, macOS ou VSCode).
+Para melhor experiência, use um terminal que suporte cores ANSI (VS Code, Linux, macOS).
 
 📚 Aprendizados
 
-Durante o desenvolvimento deste projeto, foram trabalhados:
+Durante o projeto, foram aplicados:
 
-Estruturas condicionais (if, elif, else)
+Condicionais (if, elif, else)
 
-Estruturas de repetição (for)
+Laços (for)
 
-Manipulação de strings e formatação de texto
+Cálculo automático com juros e descontos
 
-Validação básica de entrada do usuário
+Validação de entrada
 
-Lógica de cálculo de descontos e juros
-
-💡 Possíveis melhorias futuras
-
-Adicionar validação para impedir entrada de valores negativos ou letras.
-
-Implementar um sistema de notas fiscais em arquivo .txt.
-
-Criar uma interface gráfica com Tkinter ou PySimpleGUI.
-
-Permitir mais de 20 produtos com controle automático de lotes.
+Formatação profissional de texto no terminal
